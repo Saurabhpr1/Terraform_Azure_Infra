@@ -63,7 +63,7 @@ This project provisions the following Azure resources:
 
 Below is the successfully deployed Azure infrastructure provisioned using Terraform:
 
-![Azure Infrastructure](images/azure-resources.png)
+![Azure Infrastructure](infraresource.png)
 
 ### 🔎 Resources Visible in Screenshot:
 
